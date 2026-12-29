@@ -1,0 +1,8 @@
+{
+  "WIFI_SSID": "YOUR_WIFI_SSID",
+  "WIFI_PASSWORD": "YOUR_WIFI_PASSWORD",
+  "HOSTNAME": "water-sensor-1",
+  "API_ALARM_1": "https://api.callmebot.com/whatsapp.php?phone=YOUR_PHONE_NUMBER&text=WATER+LEAK+DETECTED&apikey=YOUR_API_KEY",
+  "API_ALARM_END_1": "https://api.callmebot.com/whatsapp.php?phone=YOUR_PHONE_NUMBER&text=WATER+LEAK+CLEARED&apikey=YOUR_API_KEY",
+  "ENABLE_WDT": true
+}

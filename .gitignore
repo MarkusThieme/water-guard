@@ -1,10 +1,12 @@
-# Secrets / local configuration
-src/secrets.py
+# Device secrets (NEVER commit real credentials, phone numbers, or API keys)
+config.json
+config.schema.json
 secrets.py
+src/secrets.py
 .env
 .env.local
 
-# Python & MicroPython
+# Python & MicroPython artifacts
 __pycache__/
 *.py[cod]
 *$py.class
@@ -13,19 +15,17 @@ __pycache__/
 venv/
 .pytest_cache/
 
-# Firmware & build artifacts
+# Firmware binaries
 *.bin
 *.elf
 build/
 dist/
 
-# Editor / IDE
+# Editor & OS metadata
 .vscode/
 .idea/
 .pymakr/
 *.swp
 *.swo
-
-# OS generated files
 .DS_Store
 Thumbs.db
