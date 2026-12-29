@@ -1,13 +1,31 @@
-# OS generated files
-.DS_Store
-Thumbs.db
+# Secrets / local configuration
+src/secrets.py
+secrets.py
+.env
+.env.local
+
+# Python & MicroPython
+__pycache__/
+*.py[cod]
+*$py.class
+*.mpy
+.venv/
+venv/
+.pytest_cache/
+
+# Firmware & build artifacts
+*.bin
+*.elf
+build/
+dist/
 
 # Editor / IDE
 .vscode/
 .idea/
+.pymakr/
 *.swp
 *.swo
 
-# Environment variables
-.env
-.env.local
+# OS generated files
+.DS_Store
+Thumbs.db
