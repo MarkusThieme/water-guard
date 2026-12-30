@@ -1,6 +1,6 @@
 # Water Guard
 
-Production-grade, unattended MicroPython water-leak alarm firmware for **ESP32-C6-WROOM-1** (MicroPython v1.24+).
+Production-grade, unattended MicroPython water-leak alarm firmware for **ESP32-C6-WROOM-1** (MicroPython v1.24+) that sends a chat message to users if water is detected.
 
 ## Hardware Pinout (ESP32-C6-WROOM-1)
 
