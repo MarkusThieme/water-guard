@@ -26,6 +26,8 @@ Production-grade, unattended MicroPython water-leak alarm firmware for **ESP32-C
 
 On boot, `ensure_config_schema()` writes `/config.schema.json` to LittleFS **only** when missing or changed (preventing flash wear). `load_config()` strictly validates `/config.json`; if missing, malformed, or still containing placeholder values, the device enters a safe diagnostic loop logging a `CRITICAL` error every 10 seconds (and rapid-blinking `STATUS_LED_PIN` if enabled).
 
+Invoke https://markusthieme.github.io/ESP32-MicroPython-Config-Editor/ on a browser supporting the WebUSB API (Edge, Chrome), connect the ESP32 NodeMCU with a USB cable and click "Connect ESP32". Configure the WiFi, enter a hostname, and configure the API by entering a URL that will be invoked when an alarm (water) is detected and when the alarm is no longer actrive (dry again). For example, configure a Telegram bot as explained here: https://core.telegram.org/bots/tutorial.
+
 Copy `config.example.json` to a local `config.json` (gitignored) and fill in real values:
 
 ```json
